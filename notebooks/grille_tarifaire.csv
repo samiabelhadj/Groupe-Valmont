@@ -1,0 +1,13 @@
+catégorie,saison,période,prix,min,max
+3 étoiles,basse,semaine,100,79,125
+3 étoiles,basse,week-end,114,91,142
+3 étoiles,haute,semaine,124,101,148
+3 étoiles,haute,week-end,141,115,168
+4 étoiles,basse,semaine,154,131,180
+4 étoiles,basse,week-end,176,150,205
+4 étoiles,haute,semaine,190,168,215
+4 étoiles,haute,week-end,217,191,245
+5 étoiles,basse,semaine,325,292,361
+5 étoiles,basse,week-end,371,332,412
+5 étoiles,haute,semaine,401,367,426
+5 étoiles,haute,week-end,458,419,486
